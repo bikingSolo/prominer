@@ -168,11 +168,22 @@ If you use ProMiNER in your research, please cite our paper:
 Accepted for publication in Springer Studies in Computational Intelligence (Neuroinformatics 2026).
 
 ```bibtex
-@unpublished{borisovskii2026prominer,
-  title  = {ProMiNER: Profile-Based Medical Named Entity Reranker for Russian Medical Concept Normalization},
-  author = {Borisovskii, Lev and Loukachevitch, Natalia V.},
-  year   = {2026},
-  note   = {Accepted for publication in Springer Studies in Computational Intelligence (Neuroinformatics 2026)}
+@InProceedings{10.1007/978-3-032-43720-4_21,
+author="Borisovskii, Lev
+and Loukachevitch, Natalia",
+editor="Kryzhanovsky, Boris
+and Dunin-Barkowski, Witali
+and Redko, Vladimir
+and Tiumentsev, Yury
+and Yudin, Dmitry",
+title="ProMiNER: Profile-Based Medical Named Entity Reranker for Russian Medical Concept Normalization",
+booktitle="Advances in Neural Computation, Machine Learning, and Cognitive Research X",
+year="2027",
+publisher="Springer Nature Switzerland",
+address="Cham",
+pages="290--302",
+abstract="This paper presents ProMiNER, a profile-based medical named entity reranker for biomedical concept normalization in Russian texts. The task is considered as entity linking: each biomedical mention must be mapped to a UMLS Concept Unique Identifier. The study is based on the Russian track of the BioNNE-L shared task over the NEREL-BIO corpus and a partially translated UMLS-based terminology. ProMiNER was evaluated in the post-evaluation setting after the official shared-task submission period. Starting from the multilingual BERGAMOT bi-encoder baseline, we analyze data coverage, semantic-type partitions, dictionary limitations, and typical errors caused by ontology-level homonymy, surface-form similarity, and abbreviations. We then build a staged retrieval and reranking pipeline: text normalization and vocabulary enrichment, supervised fine-tuning of the dense retriever with CUI-aware batch sampling, dictionary-based pretraining of a cross-encoder, and final listwise reranking with LambdaLoss. The main methodological contribution is a compact candidate profile representation assembled from dictionary synonyms; it allows the reranker to compare a mention not with a single name, but with an informative profile of the candidate concept. The final system achieves 73.40{\%} for Acc@1, 84.26{\%} for Acc@5, and 77.96{\%} for MRR on the Russian test set. Its scores are compared with reported Russian-track submissions only as post-evaluation context, not as an official rank. Code and experiment notebooks are available at https://github.com/bikingSolo/prominer.",
+isbn="978-3-032-43720-4"
 }
 ```
 
