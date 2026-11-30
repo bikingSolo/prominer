@@ -176,9 +176,10 @@ Large local outputs such as MLflow runs, model checkpoints, generated prediction
 
 If you use ProMiNER in your research, please cite our paper:
 
-**Lev Borisovskii, Natalia V. Loukachevitch.**  
+**Lev Borisovskii, Natalia Loukachevitch.**  
 *ProMiNER: Profile-Based Medical Named Entity Reranker for Russian Medical Concept Normalization.*  
-Accepted for publication in Springer Studies in Computational Intelligence (Neuroinformatics 2026).
+In: Advances in Neural Computation, Machine Learning, and Cognitive Research X (Neuroinformatics 2026). Studies in Computational Intelligence, vol. 1310, pp. 290–302. Springer, Cham, 2027.  
+DOI: [10.1007/978-3-032-43720-4_21](https://doi.org/10.1007/978-3-032-43720-4_21)
 
 ```bibtex
 @InProceedings{10.1007/978-3-032-43720-4_21,
