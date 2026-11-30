@@ -10,6 +10,19 @@ Resources:
 - [BioNNE-L shared task](https://github.com/nerel-ds/NEREL-BIO/tree/master/BioNNE-L_Shared_Task)
 - [CodaLab competition](https://codalab.lisn.upsaclay.fr/competitions/21568#participate)
 
+## Table of Contents
+
+- [Hugging Face Models](#hugging-face-models)
+- [Experiment Entry Points](#experiment-entry-points)
+- [Best Model Training Path](#best-model-training-path)
+- [Repository Contents](#repository-contents)
+- [Data](#data)
+- [Results](#results)
+- [Checkpoint Result Reproducibility](#checkpoint-result-reproducibility)
+- [Environment](#environment)
+- [Citation](#citation)
+- [References](#references)
+
 ## Hugging Face Models
 
 The three ProMiNER Russian-track checkpoints are available on Hugging Face Hub:
